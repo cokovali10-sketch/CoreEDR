@@ -6,6 +6,8 @@
 
 # CoreEDR
 
+[![CI](https://github.com/cokovali10-sketch/CoreEDR/actions/workflows/ci.yml/badge.svg)](https://github.com/cokovali10-sketch/CoreEDR/actions)
+
 **Production-grade Endpoint Detection and Response (EDR) / Antivirus Engine**
 
 A lightweight, high-performance EDR solution written in Rust with real-time process monitoring, heuristic analysis, YARA rule integration, ML-based threat classification, MITRE ATT&CK mapping, event correlation, and automated threat containment.
